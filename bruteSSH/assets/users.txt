@@ -1,0 +1,8 @@
+root
+administrator
+admin
+www-data
+postgres
+postfix
+guest
+local
